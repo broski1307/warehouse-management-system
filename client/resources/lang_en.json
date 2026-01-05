@@ -1,0 +1,23 @@
+{
+    "login_title": "Authorization",
+    "username_label": "Username:",
+    "password_label": "Password:",
+    "login_btn": "Login",
+    "lang_label": "Language:",
+    "auth_error": "Login Failed",
+    "refresh": "Refresh",
+    "add_prod": "Add Product",
+    "inventory_label": "Inventory Management",
+    "search_placeholder": "Search products...",
+    "export_btn": "Binary Export",
+    "table_header": " Product Name | Category | Qty | Price ",
+    "edit_qty_title": "Edit Quantity",
+    "save_btn": "Save",
+    "add_title": "Add New Product",
+    "name_label": "Name:",
+    "cat_label": "Category:",
+    "qty_label": "Quantity:",
+    "price_label": "Price:",
+    "error_val": "Validation Error!",
+    "qty_unit": "pcs."
+}

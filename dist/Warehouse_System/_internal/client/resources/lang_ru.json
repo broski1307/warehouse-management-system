@@ -1,0 +1,23 @@
+{
+    "login_title": "Авторизация",
+    "username_label": "Логин:",
+    "password_label": "Пароль:",
+    "login_btn": "Войти",
+    "lang_label": "Язык / Language:",
+    "auth_error": "Ошибка входа",
+    "refresh": "Обновить",
+    "add_prod": "Добавить товар",
+    "inventory_label": "Складской учет",
+    "search_placeholder": "Поиск товара...",
+    "export_btn": "Бинарный экспорт",
+    "table_header": " Название товара | Категория | Кол-во | Цена ",
+    "edit_qty_title": "Изменить количество",
+    "save_btn": "Сохранить",
+    "add_title": "Новый товар",
+    "name_label": "Название:",
+    "cat_label": "Категория:",
+    "qty_label": "Количество:",
+    "price_label": "Цена:",
+    "error_val": "Ошибка валидации!",
+    "qty_unit": "шт."
+}

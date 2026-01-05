@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  wms-server:
+    build: .
+    ports:
+      - "5555:5555"
+    volumes:
+      - ./server/warehouse.db:/app/server/warehouse.db
+    restart: always
